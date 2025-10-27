@@ -1,0 +1,4 @@
+export enum QueryKeys {
+  OPERATORS = 'OPERATORS_KEY',
+  OPERATORS_ADDONS = 'OPERATORS_ADDONS_KEY',
+}
